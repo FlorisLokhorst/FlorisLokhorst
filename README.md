@@ -34,15 +34,6 @@ Studying Data Science & AI at Breda University. Freelancing through my own compa
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-<br/>
-
-<div align="center">
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=FlorisLokhorst&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117)](https://github.com/FlorisLokhorst)
-
-</div>
-
-<br/>
 
 <div align="center">
 
