@@ -15,6 +15,8 @@ Studying Data Science & AI at Breda University. Freelancing through my own compa
 | **NPEC Root Phenotyping** | CV pipeline for a plant robotics lab. Segments roots in petri dish scans, traces each root tip via Dijkstra pathfinding, returns coordinates with confidence scores. Ships with a REST API, Next.js dashboard, Azure ML integration, and Airflow for weekly retraining. F1 ~0.88. | PyTorch, U-Net, FastAPI, Azure ML, Airflow, Docker |
 | **NGT Sign Language Recognition** | Real-time Dutch Sign Language recognition app. EfficientNet-B0 as primary classifier, landmark MLP as fallback when confidence dips below 70%. WebSocket streaming, 15-frame prediction smoother, sentence builder with Dutch dictionary suggestions. Packaged as a standalone exe. | PyTorch, MediaPipe, FastAPI, React, WebSockets |
 | **Emotion Detection Pipeline** | Drop in a YouTube URL, get per-sentence emotion predictions out. Transcribes with Whisper or AssemblyAI (with speaker diarization), translates Dutch to English via MarianMT, then classifies into 7 emotions with a fine-tuned transformer. | Whisper, HuggingFace Transformers, MarianMT, AssemblyAI |
+| **Coral Damage Detection** | CNN classifier for identifying damaged and diseased coral from images, designed for eventual integration with live drone footage. Built to give conservation teams a scalable automated monitoring tool. | PyTorch, CNN, Computer Vision |
+| **3D Stock Causality Mapper** | Real-time causal graph of stock relationships rendered in a custom 3D environment. Uses Tigramite to infer directed causal links between stocks rather than plain correlations — showing which stocks actually drive which others. | Tigramite, Python, JavaScript |
 
 <br/>
 
